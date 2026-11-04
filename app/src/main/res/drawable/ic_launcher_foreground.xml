@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing Wi-Fi arcs on top -->
+    <path
+        android:pathData="M33,38 C45.5,27 62.5,27 75,38"
+        android:strokeWidth="3.6"
+        android:strokeColor="#00F2FE"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M40,46 C48.5,38.5 59.5,38.5 68,46"
+        android:strokeWidth="3.2"
+        android:strokeColor="#38EF7D"
+        android:strokeLineCap="round" />
+
+    <!-- Musical Note Stem and Flag -->
+    <path
+        android:pathData="M59,32 L59,65 C56.5,63.5 53.5,63 50,64 C44.5,65.5 41,70.5 42,75.5 C43.2,80.2 48.5,83 54,81.5 C59,80 62,75.5 62,70.5 L62,42 L72,39 L72,33 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="32"
+                android:endX="72"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00F2FE" />
+                <item android:offset="0.5" android:color="#4FACFE" />
+                <item android:offset="1.0" android:color="#38EF7D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wi-Fi Dot / Sparkle -->
+    <path
+        android:pathData="M54,54 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#FFFFFF" />
+</vector>

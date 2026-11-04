@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aurora",
+  "description": "Local Wi-Fi music streaming server with browser web player and ALAC decoder support",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
